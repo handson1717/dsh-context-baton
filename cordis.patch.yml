@@ -1,0 +1,9 @@
+# dsh-context-baton — bundle 清单补丁
+# 默认不自动记忆任何会话：需用户在输入栏开关手动开启并选择记忆文件夹。
+# 想调全局默认值可在 profile 的 cordis.patch.yml 同名 id (context-baton) 下覆盖 config，
+# 或直接在本插件设置页修改（设置页保存的值优先于本文件，立即生效无需重启）。
+- insert:
+    - id: context-baton
+      name: dsh-context-baton
+      config:
+        enabled: true

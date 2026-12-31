@@ -1,0 +1,49 @@
+{
+  "name": "dsh-context-baton",
+  "version": "0.1.0",
+  "description": "专为解决本地模型上下文长度不够长，自动开启新对话并自动回忆：上下文快满时自动把关键内容写成你能直接看懂的 Markdown 记忆笔记，新会话自己读笔记接着聊。直连 Basalt / LM Studio 实载窗口监控剩余空间，也支持一键交接，默认零提示词注入。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    },
+    "engines": {
+      "dsh": ">=0.4.0-rc.1"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "memory",
+    "context-handoff",
+    "lm-studio",
+    "basalt"
+  ],
+  "license": "MIT"
+}
