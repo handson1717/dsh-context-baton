@@ -59,10 +59,13 @@ Summaries call standard OpenAI-compatible `/v1/chat/completions` endpoints. Comp
 
 This plugin is packaged as a standard DSH bundle (`dsh-context-baton-0.1.0.tgz`, pure native ESM, zero runtime dependencies, no build scripts):
 
-1. **Install from `.tgz` (universal)**:
-   - On GitHub, download `dsh-context-baton-0.1.0.tgz` from the repository's **Releases** page (or copy its download URL).
-   - In DSH, go to **Settings → Plugins → Add plugin** and paste the `.tgz` download link (or pick the downloaded `.tgz` file directly).
-   - CLI equivalent: `dsh plugin --profile desktop add -w "<.tgz URL>"`.
+1. **Install from `.tgz` (universal, recommended)**:
+   - Copy this direct package URL (or [click to download](https://github.com/handson1717/dsh-context-baton/releases/download/v0.1.0/dsh-context-baton-0.1.0.tgz) the `.tgz` file to your computer):
+     ```text
+     https://github.com/handson1717/dsh-context-baton/releases/download/v0.1.0/dsh-context-baton-0.1.0.tgz
+     ```
+   - In DSH, go to **Settings → Plugins → Add plugin** and paste the URL above to install (or pick the downloaded `.tgz` file directly).
+   - CLI equivalent: `dsh plugin --profile desktop add -w "https://github.com/handson1717/dsh-context-baton/releases/download/v0.1.0/dsh-context-baton-0.1.0.tgz"`.
 2. **Install via DSH official Custom Plugin Index (with a browsable store page)**:
    - The author hosts the code in any **HTTPS Git repository** (GitHub, Gitee, etc.), generates `index.json` with `scripts/make-index.mjs`, and hosts it at a direct HTTPS URL.
    - Users enable **Custom Plugin Index** in DSH under **Settings → Plugins → Experimental**, add that `index.json` URL under the **Discover** tab, and can search, install, and update with one click.

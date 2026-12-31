@@ -60,10 +60,13 @@
 
 本插件已打包为标准 DSH bundle（`dsh-context-baton-0.1.0.tgz`，纯原生 ESM、零第三方运行时依赖、无构建脚本），提供以下安装方式：
 
-1. **通过 `.tgz` 安装包安装（最通用）**：
-   - 在 GitHub 仓库的 **Releases** 页面下载（或复制链接）`dsh-context-baton-0.1.0.tgz`。
-   - 打开 DSH「设置 → 插件 → 添加插件」，粘贴 `.tgz` 下载直链后确认安装（也可直接选择下载到本地的 `.tgz` 文件）。
-   - 也可以在终端执行：`dsh plugin --profile desktop add -w "<.tgz 直链地址>"`。
+1. **通过 `.tgz` 安装包安装（最通用，推荐）**：
+   - 直接复制下面这条安装包下载直链（或点击[下载安装包](https://github.com/handson1717/dsh-context-baton/releases/download/v0.1.0/dsh-context-baton-0.1.0.tgz)保存到电脑）：
+     ```text
+     https://github.com/handson1717/dsh-context-baton/releases/download/v0.1.0/dsh-context-baton-0.1.0.tgz
+     ```
+   - 打开 DSH「设置 → 插件 → 添加插件」，粘贴上面的链接后确认安装（也可直接选择下载到本地的 `.tgz` 文件）。
+   - 也可以在终端执行：`dsh plugin --profile desktop add -w "https://github.com/handson1717/dsh-context-baton/releases/download/v0.1.0/dsh-context-baton-0.1.0.tgz"`。
 2. **通过 DSH 官方「自定义插件索引」安装（有市场浏览页）**：
    - 作者将代码托管在任意 **HTTPS Git 仓库**（GitHub 或 Gitee 等均可），并按 `scripts/make-index.mjs` 生成 `index.json` 放到一个 HTTPS 直链地址。
    - 使用者在 DSH「设置 → 插件 → 实验性插件」开启 **自定义插件索引**，在插件页「发现」标签添加该 `index.json` 地址，即可搜索并一键安装、后续升级。
